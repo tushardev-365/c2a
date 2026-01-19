@@ -1,0 +1,25 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="9.53674e-07" y="-0.000124931" width="63.1538" height="63.1538"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(9.08px);clip-path:url(#bgblur_0_2344_33785_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_d_2344_33785)" data-figma-bg-blur-radius="18.1538">
+<rect x="9.07692" y="1.5127" width="45" height="45" rx="10" fill="white" fill-opacity="0.1" shape-rendering="crispEdges"/>
+<rect x="9.45513" y="1.8909" width="44.2436" height="44.2436" rx="9.62179" stroke="url(#paint0_linear_2344_33785)" stroke-width="0.75641" shape-rendering="crispEdges"/>
+<path d="M26.4323 32.3916H22.5738V19.9864H26.4323V32.3916ZM24.4823 18.3269C23.2791 18.3269 22.2834 17.2897 22.2834 16.045C22.2834 14.8418 23.2791 13.8461 24.4823 13.8461C25.727 13.8461 26.7227 14.8418 26.7227 16.045C26.7227 17.2897 25.727 18.3269 24.4823 18.3269ZM40.8289 32.3916H37.012V26.3757C37.012 24.9236 36.9705 23.0981 34.979 23.0981C32.9875 23.0981 32.6971 24.6332 32.6971 26.2512V32.3916H28.8387V19.9864H32.5312V21.6875H32.5727C33.112 20.7332 34.3567 19.696 36.2237 19.696C40.1236 19.696 40.8704 22.2683 40.8704 25.5874V32.3916H40.8289Z" fill="#FFAE00"/>
+</g>
+<defs>
+<filter id="filter0_d_2344_33785" x="9.53674e-07" y="-0.000124931" width="63.1538" height="63.1538" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="2.26923" operator="erode" in="SourceAlpha" result="effect1_dropShadow_2344_33785"/>
+<feOffset dy="7.5641"/>
+<feGaussianBlur stdDeviation="5.67308"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2344_33785"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2344_33785" result="shape"/>
+</filter>
+<clipPath id="bgblur_0_2344_33785_clip_path" transform="translate(-9.53674e-07 0.000124931)"><rect x="9.07692" y="1.5127" width="45" height="45" rx="10"/>
+</clipPath><linearGradient id="paint0_linear_2344_33785" x1="49.1427" y1="1.51269" x2="65.0066" y2="7.86843" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#162766"/>
+</linearGradient>
+</defs>
+</svg>
